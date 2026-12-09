@@ -36,7 +36,7 @@ make fmt       # ruff format + ruff check --fix
 make check     # lint + format check + test
 ```
 
-`uv run python -m magpy_lite` also launches it. Python is `>=3.10`.
+`uv run python -m magpy_lite` also launches it. Python is `>=3.11`.
 
 ## Layout
 
