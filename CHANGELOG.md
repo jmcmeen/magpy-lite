@@ -9,7 +9,8 @@ All notable changes to this project are documented here. The format is based on
 ### Changed
 
 - **Behavior change:** magpy-lite requires Python 3.11 or later. Python 3.10 reached end
-  of life in October 2026; on 3.10, pip keeps installing 0.1 (#15)
+  of life in October 2026; pip on 3.10 keeps installing 0.1.8, the last release to
+  support it (#15)
 
 ### Added
 
