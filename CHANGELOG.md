@@ -6,6 +6,15 @@ All notable changes to this project are documented here. The format is based on
 
 ## [Unreleased]
 
+### Changed
+
+- **Behavior change:** magpy-lite requires Python 3.11 or later. Python 3.10 reached end
+  of life in October 2026; on 3.10, pip keeps installing 0.1 (#15)
+
+### Added
+
+- CONTRIBUTING.md, from the package template (#15)
+
 ## [0.1.4] - 2026-10-27
 
 ### Added
